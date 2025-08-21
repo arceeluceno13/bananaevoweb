@@ -1,0 +1,1 @@
+import{j as r}from"./index-DMtbTU2A.js";const i=({message:e})=>r.jsxs("div",{className:"mb-4 rounded-xl border border-white/20 bg-white/10 p-3 text-sm text-white",children:[e??"You’re viewing a preview. Log in to unlock full features."," "]});export{i as P};

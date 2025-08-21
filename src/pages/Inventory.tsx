@@ -1,0 +1,27 @@
+// src/pages/Inventory.tsx
+import React from 'react';
+import Navbar from '../components/navbar';
+import Footer from '../components/Footer';
+
+const Inventory: React.FC = () => {
+  return (
+    <div className="bg-gradient-to-b from-purple-900 to-indigo-900 text-white flex flex-col">
+      <Navbar />
+
+      <main className="min-h-screen flex-grow px-4 md:px-8 max-w-3xl mx-auto w-full py-8">
+        <h1 className="text-3xl font-bold mb-6">Inventory</h1>
+
+        {/* Empty placeholder — add your UI here */}
+        <div className="rounded-xl bg-purple-800/60 p-6 shadow">
+          <p className="text-gray-200">
+            This page is intentionally empty. 
+          </p>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default Inventory;
